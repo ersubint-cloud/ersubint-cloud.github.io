@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.architecton.app",
+      "sha256_cert_fingerprints": [
+        "55:A9:3A:61:ED:82:3F:90:D6:FF:0A:88:FB:97:6B:8B:BD:C7:7F:13:7C:60:85:07:17:4F:EE:57:F3:CE:AB:C0"
+      ]
+    }
+  }
+]
